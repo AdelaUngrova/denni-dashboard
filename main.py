@@ -16,7 +16,6 @@ def main(page: ft.Page):
     views = [summary, week, expenses, time_tracking, tasks]
     state = {"index": 0}
 
-    # ---------- aplikace po přihlášení ----------
     def refresh():
         user_id = page.session.get("user_id")
         body.content = views[state["index"]].build(page, user_id, refresh)
@@ -54,7 +53,7 @@ def main(page: ft.Page):
         )
         refresh()
 
-    # ---------- přihlášení ----------
+    #  přihlášení 
     def on_login_success(user_id, username):
         page.session.set("user_id", user_id)
         page.session.set("username", username)
@@ -71,4 +70,3 @@ def main(page: ft.Page):
 
 
 ft.app(target=main)
-# Jako web: ft.app(target=main, view=ft.AppView.WEB_BROWSER)
