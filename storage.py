@@ -7,7 +7,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 DB = Path(__file__).with_name("app.db")
-TABLES = {"expenses", "time_entries", "tasks"}  # povolené tabulky
+TABLES = {"expenses", "time_entries", "tasks"} 
 
 
 @contextmanager
@@ -82,7 +82,7 @@ def login(username: str, password: str):
     return None
 
 
-# ---------- data vždy jen pro daného uživatele ----------
+# data vždy jen pro daného uživatele
 def todays(table: str, user_id: int):
     assert table in TABLES
     with db() as c:
@@ -122,7 +122,7 @@ def add(table: str, user_id: int, day: str | None = None, **fields):
 
 def delete(table: str, user_id: int, row_id: int):
     assert table in TABLES
-    with db() as c:  # user_id v podmínce = nikdo nesmaže cizí záznam
+    with db() as c: 
         c.execute(f"DELETE FROM {table} WHERE id = ? AND user_id = ?", (row_id, user_id))
 
 
