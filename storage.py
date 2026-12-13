@@ -82,7 +82,7 @@ def login(username: str, password: str):
     return None
 
 
-# data vždy jen pro daného uživatele 
+# ---------- data vždy jen pro daného uživatele ----------
 def todays(table: str, user_id: int):
     assert table in TABLES
     with db() as c:
