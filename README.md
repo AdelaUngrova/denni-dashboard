@@ -31,7 +31,7 @@ Při prvním spuštění se vytvoří databáze `app.db`. Na úvodní obrazovce 
 
 ### Spuštění v prohlížeči
 
-Na posledním řádku `main.py` nahraď volání `ft.app(target=main)` za:
+Na posledním řádku `main.py` nahraď `ft.app(target=main)` za:
 
 ```python
 ft.app(target=main, view=ft.AppView.WEB_BROWSER)
