@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36296182/README.md)
+
 # Denní přehled
 
 Aplikace v Pythonu a [Fletu](https://flet.dev) pro každodenní přehled: zapisuj, kolik jsi utratil a na čem si strávil čas a co ještě musíš udělat. Z těchto dat se automaticky vytvoří souhrn dne i týdne.
